@@ -1,0 +1,52 @@
+.banner-section {
+  background-color: #ffffff;
+  margin-top: 0px;
+}
+
+.banner-carousel {
+  width: 100%;
+  border-radius: 1rem;
+  overflow: hidden;
+}
+
+.banner-image {
+  object-fit: cover;
+  width: 100%;
+  height: 400px;
+}
+
+/* Tùy chỉnh các chấm chỉ báo (indicators) */
+.banner-carousel .carousel-indicators [data-bs-target] {
+  background-color: #fff;
+  opacity: 0.7;
+  border-radius: 50%;
+  width: 8px;
+  height: 8px;
+  border: none;
+  margin: 0 4px;
+}
+
+.banner-carousel .carousel-indicators .active {
+  background-color: #00b14f; /* Màu xanh lá cây đặc trưng của JobHive */
+  opacity: 1;
+}
+
+/* Tùy chỉnh các nút điều khiển (controls) */
+.banner-carousel .carousel-control-prev,
+.banner-carousel .carousel-control-next {
+  width: auto;
+  padding: 0 4rem; /* Move arrows closer to the image */
+}
+
+.carousel-control-icon-wrapper {
+  background-color: rgba(255, 255, 255, 0.7);
+  border-radius: 50%;
+  width: 40px;
+  height: 40px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #333; /* Darker color for better visibility */
+  font-size: 16px;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}

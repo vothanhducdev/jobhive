@@ -1,0 +1,161 @@
+.job-detail-page {
+    background-color: #f7f8fa;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Card Styles */
+.job-detail-page .card {
+    border: none;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+    transition: box-shadow 0.3s ease;
+}
+
+.job-detail-page .card:hover {
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.08);
+}
+
+/* Action Buttons */
+.job-action-btn {
+    transition: all 0.2s ease-in-out;
+}
+
+.job-action-btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+
+/* Header Section */
+.company-logo-detail {
+    width: 80px;
+    height: 80px;
+    object-fit: contain;
+    border: 1px solid #eee;
+    border-radius: 8px;
+    flex-shrink: 0;
+    background-color: white;
+}
+
+.company-logo-placeholder {
+    width: 80px;
+    height: 80px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 8px;
+    font-size: 2rem;
+    font-weight: bold;
+    color: white;
+    flex-shrink: 0;
+}
+
+.job-title {
+    font-weight: 700;
+    color: #333;
+}
+
+/* Details Grid */
+.detail-item {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    background-color: #f8f9fa;
+    padding: 1rem;
+    border-radius: 8px;
+    height: 100%;
+}
+
+.detail-icon {
+    font-size: 1.5rem;
+    color: #007bff;
+    width: 30px;
+    text-align: center;
+}
+
+.detail-item p {
+    margin: 0;
+    color: #555;
+    font-size: 0.95rem;
+}
+.detail-item strong {
+    display: block;
+    color: #333;
+    font-size: 0.8rem;
+    margin-bottom: 2px;
+    text-transform: uppercase;
+}
+
+
+/* Prose content for description, skills etc */
+.section-title {
+    font-weight: 600;
+    margin-bottom: 1.5rem;
+    padding-bottom: 0.5rem;
+    border-bottom: 2px solid #eee;
+}
+
+.prose {
+    line-height: 1.8;
+    color: #444;
+}
+
+.prose h1, .prose h2, .prose h3, .prose h4, .prose h5 {
+    font-weight: 600;
+    margin-top: 1.5em;
+    margin-bottom: 1em;
+}
+
+.prose p {
+    margin-bottom: 1.25em;
+}
+
+.prose ul {
+    padding-left: 1.5em;
+    list-style-type: disc;
+}
+
+.prose li {
+    margin-bottom: 0.5em;
+}
+
+.prose a {
+    color: #007bff;
+    text-decoration: none;
+}
+.prose a:hover {
+    text-decoration: underline;
+}
+
+/* Sidebar */
+.company-logo-sidebar {
+    width: 60px;
+    height: 60px;
+    object-fit: contain;
+    border: 1px solid #eee;
+    border-radius: 50%;
+}
+
+.company-logo-placeholder.mx-auto.mb-2 {
+    width: 60px;
+    height: 60px;
+    font-size: 1.5rem;
+    border-radius: 50%;
+}
+
+.company-details-sidebar p {
+    margin-bottom: 0.75rem;
+    font-size: 0.9rem;
+    color: #555;
+}
+
+.company-details-sidebar strong {
+    color: #333;
+}
+
+/* Responsive adjustments */
+@media (max-width: 991.98px) {
+    .position-sticky {
+        position: static !important;
+    }
+}

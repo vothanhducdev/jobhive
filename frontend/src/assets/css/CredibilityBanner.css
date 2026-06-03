@@ -1,0 +1,41 @@
+.credibility-banner-container {
+    background: linear-gradient(45deg, #004d40, #00796b);
+    color: white;
+    padding: 80px 40px;
+    text-align: center;
+    border-radius: 12px;
+    margin: 40px 0;
+    box-shadow: 0 10px 20px rgba(0, 77, 64, 0.2);
+}
+
+.credibility-banner-content h2 {
+    font-size: 2.5rem;
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+
+.credibility-banner-content p {
+    font-size: 1.1rem;
+    max-width: 600px;
+    margin: 0 auto 30px;
+    opacity: 0.9;
+}
+
+.register-button {
+    background-color: #ffffff;
+    color: #004d40;
+    border: none;
+    padding: 15px 35px;
+    font-size: 1rem;
+    font-weight: bold;
+    border-radius: 50px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+.register-button:hover {
+    background-color: #f0f0f0;
+    transform: translateY(-3px);
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.15);
+}

@@ -1,0 +1,31 @@
+.container {
+  text-align: center;
+  padding: 60px 20px;
+}
+
+.code {
+  font-size: 80px;
+  margin: 0;
+  color: #6c757d;
+}
+
+.title {
+  font-size: 32px;
+  margin-top: 10px;
+}
+
+.text {
+  margin-top: 10px;
+  font-size: 18px;
+  color: #555;
+}
+
+.button {
+  display: inline-block;
+  margin-top: 20px;
+  padding: 10px 20px;
+  background: #007bff;
+  color: white;
+  border-radius: 8px;
+  text-decoration: none;
+}

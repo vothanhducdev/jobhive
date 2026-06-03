@@ -1,0 +1,38 @@
+# --- OS / Editors ---
+.DS_Store
+Thumbs.db
+*.log
+*.tmp
+*.swp
+.idea/
+.vscode/
+
+# --- Node / React (frontend) ---
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+frontend/.parcel-cache/
+npm-debug.log*
+yarn-error.log*
+.pnpm-store/
+*.tsbuildinfo
+coverage/
+
+# --- Laravel / PHP (backend) ---
+backend/vendor/
+backend/node_modules/
+backend/public/hot
+backend/public/storage
+backend/storage/*.key
+backend/storage/app/*
+backend/storage/framework/cache/data/*
+backend/storage/framework/sessions/*
+backend/storage/framework/views/*
+backend/storage/logs/*
+backend/.env
+backend/.env.*
+backend/.phpunit.result.cache
+
+# --- Env files at root or anywhere else ---
+.env
+.env.*

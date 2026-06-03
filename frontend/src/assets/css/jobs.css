@@ -1,0 +1,71 @@
+/* Màu sắc tùy chỉnh */
+.bg-light-gray { background-color: #f3f4f6 !important; }
+.bg-light-blue { background-color: #e6f7ff !important; }
+.text-primary-custom { color: #1890ff !important; }
+
+/* Ẩn thanh cuộn cho danh sách filter nhưng vẫn cuộn được */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;  /* IE and Edge */
+  scrollbar-width: none;  /* Firefox */
+}
+
+/* Giới hạn dòng text tiêu đề */
+.text-truncate-2 {
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+/* Hiệu ứng hover cho card */
+.hover-shadow:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 .5rem 1rem rgba(0,0,0,.15)!important;
+  transition: all 0.2s ease-in-out;
+}
+
+/* Style cho nút trái tim (save job) */
+.job-card-save-btn {
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  border: 1px solid #e0e0e0;
+  color: #888;
+}
+.job-card-save-btn.liked {
+  background-color: #fff5f5;
+  color: #ff4d4f;
+  border-color: #ff4d4f;
+}
+
+/* Style cho popup chi tiết công việc */
+.job-detail-popup {
+  position: absolute;
+  z-index: 1000;
+  width: 380px;
+  max-width: 90vw;
+  background-color: white;
+  border: 1px solid #e0e0e0;
+  border-radius: 12px;
+  transition: opacity 0.2s ease-in-out, transform 0.2s ease-in-out;
+  opacity: 1;
+  transform: translateX(0);
+}
+
+.popup-content {
+  max-height: 250px; /* Giới hạn chiều cao và cho phép cuộn */
+  overflow-y: auto;
+  padding-right: 10px; /* Thêm khoảng trống cho thanh cuộn */
+}
+
+.popup-content::-webkit-scrollbar { width: 5px; }
+.popup-content::-webkit-scrollbar-track { background: #f1f1f1; border-radius: 10px;}
+.popup-content::-webkit-scrollbar-thumb { background: #ccc; border-radius: 10px;}
+.popup-content::-webkit-scrollbar-thumb:hover { background: #aaa; }

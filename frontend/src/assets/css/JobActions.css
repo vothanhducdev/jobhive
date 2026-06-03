@@ -1,0 +1,39 @@
+.job-actions {
+    display: flex;
+    gap: 10px;
+}
+
+.save-button,
+.apply-button {
+    padding: 10px 15px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+.save-button {
+    background-color: #f0f0f0;
+    color: #333;
+}
+
+.save-button:hover {
+    background-color: #e0e0e0;
+}
+
+.save-button.saved {
+    color: #00b14f;
+}
+
+.save-button.saved:hover {
+    background-color: #e6f7ee;
+}
+
+.apply-button {
+    background-color: #00b14f;
+    color: white;
+}
+
+.apply-button:hover {
+    background-color: #009a44;
+}
